@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>1 İlimiz Mübarək ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #1f2937, #020617);
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #f8fafc;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(2, 6, 23, 0.9);
+      border-radius: 24px;
+      padding: 40px;
+      max-width: 720px;
+      box-shadow: 0 0 60px rgba(0,0,0,0.6);
+      line-height: 1.9;
+      text-align: center;
+      z-index: 10;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 30px;
+      color: #fde68a;
+      margin-bottom: 24px;
+    }
+
+    p {
+      font-size: 17px;
+      margin-bottom: 16px;
+    }
+
+    .emoji {
+      font-size: 22px;
+      margin: 12px 0;
+    }
+
+    .signature {
+      margin-top: 30px;
+      font-style: italic;
+      color: #c7d2fe;
+      font-size: 16px;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 18px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.7;
+      }
+      to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>1 il… və hələ də buradayıq 💖</h1>
+
+    <p>
+      Bir il… Amma elə bil dünən idi sənə ilk <strong>“salam”</strong> yazdığım.
+      Bir ilə baxıram — qırğınlar, küsüb barışmalar, mənim dramlarım,
+      sənin əsəbilərin… hamısı karusel kimi fırlanıb keçib,
+      amma yenə də bir-birimizi buraxmamışıq.
+    </p>
+
+    <p>
+      Uzaq məsafə çox şeyi götürə bilərdi,
+      amma bizi götürə bilmədi.
+      Çünki sən də, mən də bir-birimizə ilişib qalmışıq 😂
+    </p>
+
+    <div class="emoji">💞💋💞</div>
+
+    <p>
+      İl boyu mən əsəbləşdim, sən trip atdın,
+      mən ağladım, sən geri gəldin…
+      Və bu qəribə şeyin adı sevgidir deyəsən —
+      deyim ki, məndən qurtuluş yoxdu 😌
+    </p>
+
+    <p>
+      Bir il boyunca mənə həm əsəb,
+      həm sevgi, həm də ən gözəl <strong>“yaxınım”</strong> hissini
+      yaşatdığın üçün çox sağ ol.
+      Uzaqdan da olsa, yanımdaymışsan kimi hiss etdirmisən.
+    </p>
+
+    <div class="emoji">😍🤣✨</div>
+
+    <p>
+      Gəl bundan sonra da bir-birimizi yeyə-yeyə sevək.
+      <strong>1 ilimiz mübarək, ficummmm 😚😍</strong>
+    </p>
+
+    <p>
+      Əsəblərimi yeyənim, gülüşümü qaytaranım,
+      dramımı səbrlə çəkənim —
+      xoş gəldik <strong>1 yaşımıza</strong>.
+    </p>
+
+    <p>
+      İndi hazır ol…
+      ikinci ilə daha çox dava,
+      daha çox barışıq,
+      daha çox gülmək planlaşdırıram 🤫😁
+    </p>
+
+    <p>
+      Amma zarafat bir yana…
+      sən olmasan mən kimlə dalaşacam,
+      kimə trip atacam,
+      kimə naz edəcəm?
+    </p>
+
+    <p>
+      Hə bir də…
+      kim mənə <em>“gedegudelərə özünü göstərmə”</em>
+      deyə əsəbiləşəcək? 🤣
+    </p>
+
+    <div class="emoji">❤️‍🔥🫂</div>
+
+    <p>
+      Biz 1 il əvvəl təsadüf kimi başlayıb,
+      indi vərdiş olmuşuq bir-birimizə.
+      Sən mənim ən çox hirsləndiyim,
+      amma ən çox sevdiyim insansan 🤫
+    </p>
+
+    <div class="signature">
+      — həmişə sənin olan qız 💌
+    </div>
+  </div>
+
+  <!-- Uçan ürəklər -->
+  <script>
+    const hearts = ["💖","💗","💘","💞","💓","❤️‍🔥","💝"];
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerText = hearts[Math.floor(Math.random()*hearts.length)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (15 + Math.random() * 25) + "px";
+      heart.style.animationDuration = (4 + Math.random() * 3) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 7000);
+    }, 400);
+  </script>
+
+  <!-- Arxa fon musiqi (internetdən çəkilir) -->
+  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    Sizin brauzer audio oynada bilmir.
+  </audio>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>1 İlimiz Mübarək ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #1f2937, #020617);
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #f8fafc;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(2, 6, 23, 0.9);
+      border-radius: 24px;
+      padding: 40px;
+      max-width: 720px;
+      box-shadow: 0 0 60px rgba(0,0,0,0.6);
+      line-height: 1.9;
+      text-align: center;
+      z-index: 10;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 30px;
+      color: #fde68a;
+      margin-bottom: 24px;
+    }
+
+    p {
+      font-size: 17px;
+      margin-bottom: 16px;
+    }
+
+    .emoji {
+      font-size: 22px;
+      margin: 12px 0;
+    }
+
+    .signature {
+      margin-top: 30px;
+      font-style: italic;
+      color: #c7d2fe;
+      font-size: 16px;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 18px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.7;
+      }
+      to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>1 il… və hələ də buradayıq 💖</h1>
+
+    <p>
+      Bir il… Amma elə bil dünən idi sənə ilk <strong>“salam”</strong> yazdığım.
+      Bir ilə baxıram — qırğınlar, küsüb barışmalar, mənim dramlarım,
+      sənin əsəbilərin… hamısı karusel kimi fırlanıb keçib,
+      amma yenə də bir-birimizi buraxmamışıq.
+    </p>
+
+    <p>
+      Uzaq məsafə çox şeyi götürə bilərdi,
+      amma bizi götürə bilmədi.
+      Çünki sən də, mən də bir-birimizə ilişib qalmışıq 😂
+    </p>
+
+    <div class="emoji">💞💋💞</div>
+
+    <p>
+      İl boyu mən əsəbləşdim, sən trip atdın,
+      mən ağladım, sən geri gəldin…
+      Və bu qəribə şeyin adı sevgidir deyəsən —
+      deyim ki, məndən qurtuluş yoxdu 😌
+    </p>
+
+    <p>
+      Bir il boyunca mənə həm əsəb,
+      həm sevgi, həm də ən gözəl <strong>“yaxınım”</strong> hissini
+      yaşatdığın üçün çox sağ ol.
+      Uzaqdan da olsa, yanımdaymışsan kimi hiss etdirmisən.
+    </p>
+
+    <div class="emoji">😍🤣✨</div>
+
+    <p>
+      Gəl bundan sonra da bir-birimizi yeyə-yeyə sevək.
+      <strong>1 ilimiz mübarək, ficummmm 😚😍</strong>
+    </p>
+
+    <p>
+      Əsəblərimi yeyənim, gülüşümü qaytaranım,
+      dramımı səbrlə çəkənim —
+      xoş gəldik <strong>1 yaşımıza</strong>.
+    </p>
+
+    <p>
+      İndi hazır ol…
+      ikinci ilə daha çox dava,
+      daha çox barışıq,
+      daha çox gülmək planlaşdırıram 🤫😁
+    </p>
+
+    <p>
+      Amma zarafat bir yana…
+      sən olmasan mən kimlə dalaşacam,
+      kimə trip atacam,
+      kimə naz edəcəm?
+    </p>
+
+    <p>
+      Hə bir də…
+      kim mənə <em>“gedegudelərə özünü göstərmə”</em>
+      deyə əsəbiləşəcək? 🤣
+    </p>
+
+    <div class="emoji">❤️‍🔥🫂</div>
+
+    <p>
+      Biz 1 il əvvəl təsadüf kimi başlayıb,
+      indi vərdiş olmuşuq bir-birimizə.
+      Sən mənim ən çox hirsləndiyim,
+      amma ən çox sevdiyim insansan 🤫
+    </p>
+
+    <div class="signature">
+      — həmişə sənin olan qız 💌
+    </div>
+  </div>
+
+  <!-- Uçan ürəklər -->
+  <script>
+    const hearts = ["💖","💗","💘","💞","💓","❤️‍🔥","💝"];
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerText = hearts[Math.floor(Math.random()*hearts.length)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (15 + Math.random() * 25) + "px";
+      heart.style.animationDuration = (4 + Math.random() * 3) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 7000);
+    }, 400);
+  </script>
+
+  <!-- Arxa fon musiqi (internetdən çəkilir) -->
+  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    Sizin brauzer audio oynada bilmir.
+  </audio>
+
+</body>
+</html>
